@@ -30,5 +30,13 @@
   "clinical-medicine": {
     "label": "临床医学",
     "description": "医学方向的基础与临床课程。"
+  },
+  "language": {
+    "label": "语言",
+    "description": "英语、中文写作与学术交流类课程。"
+  },
+  "general-education": {
+    "label": "通识",
+    "description": "通识类跨学科课程。"
   }
 }
