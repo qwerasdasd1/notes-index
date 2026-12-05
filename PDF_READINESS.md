@@ -15,7 +15,7 @@ Four repositories already contain a usable PDF that could back a PDF preview:
 
 | Repository | Existing PDF | Size | Release asset | Existing `.toc` |
 | --- | --- | ---: | --- | --- |
-| `JiamingShi-JsPhys/chem-notes` | `General_Chemistry_en.pdf`, `General_Chemistry_zh.pdf` | 229,821 / 501,915 B | `v1.0` | No |
+| `JiamingShi-JsPhys/chem-notes` | `General_Chemistry_en.pdf`, `General_Chemistry_zh.pdf` | 229,821 / 501,915 B | `v1.0` | Yes (en/zh) |
 | `qwerasdasd1/Calculus-notes` | `Calculus.pdf` | 928,920 B | No | No |
 | `qwerasdasd1/Linear-Algebra-notes` | `Linear Algebra.pdf` | 585,884 B | No | No |
 | `qwerasdasd1/PDE-notes` | `main.pdf` | 93,095 B | No | No |
@@ -29,8 +29,10 @@ Three repositories have no PDF at all:
 | `westlake-drawer/Probability-Theory` | No | No |
 
 All seven repositories do have a main TeX file with `\tableofcontents`, but that
-does not provide a PDF or a `.toc` file by itself. Producing a `.toc` would
-require compiling the TeX, which was intentionally not done for this audit.
+does not provide a PDF or a `.toc` file by itself. The chemistry TOCs were
+subsequently compiled from `chem-notes` commit
+`5dc68cee6428df7d8fb86f701af2c74d3ff82bd8` and added under
+`content/repository-tabs/chemistry/general-chemistry/undated/jiamingshi-jsphys/`.
 
 ## Existing PDF URLs
 
@@ -91,10 +93,10 @@ For two PDFs, use a `documents` group, with one `file` and `source` per document
 - Existing PDFs: `chem-notes` (two editions), `Calculus-notes`,
   `Linear-Algebra-notes`, and `PDE-notes`.
 - No existing PDF: Measure Theory, ODE, and Probability Theory.
-- No existing `.toc` exists for any of the seven repositories. Therefore none of
-  them can expose a PDF tab from currently committed files alone: a local tab
-  file must be added first.
+- The remaining six repositories have no existing `.toc`; chemistry now has
+  English and Chinese TOCs. A local tab file is still mandatory before the
+  other repositories can expose a PDF tab.
 - If local tab files are supplied later, the lowest-effort order is
-  `chem-notes` → `PDE-notes` → `Calculus-notes` → `Linear-Algebra-notes`.
+  `PDE-notes` → `Calculus-notes` → `Linear-Algebra-notes`.
 
 FAA is intentionally excluded from this audit.
