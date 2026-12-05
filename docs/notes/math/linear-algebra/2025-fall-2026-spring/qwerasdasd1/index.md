@@ -3,6 +3,10 @@ title: Linear Algebra
 description: Vector spaces, matrices, linear maps, eigenvalues, and Jordan form.
 sidebar_label: qwerasdasd1
 slug: /notes/math/linear-algebra
+pdfSources:
+  - id: lecture-notes
+    label: PDF v2026.12.05
+    url: https://github.com/qwerasdasd1/Linear-Algebra-notes/releases/download/v2026.12.05/Linear-Algebra-notes.pdf
 ---
 
 # Linear Algebra
@@ -13,4 +17,4 @@ Lecture notes for Linear Algebra Track A, covering both semesters. LaTeX sources
 
 - Repository: [Linear-Algebra-lecture-notes-2025fall-2026spring](https://github.com/qwerasdasd1/Linear-Algebra-notes)
 - Contents: vector spaces, matrices, linear maps, orthogonality, eigenvalues, and Jordan form.
-- Reading: see the repository README and file list for PDFs.
+- Reading: open the **PDF** tab or [download the PDF](https://github.com/qwerasdasd1/Linear-Algebra-notes/releases/download/v2026.12.05/Linear-Algebra-notes.pdf). The [v2026.12.05 release](https://github.com/qwerasdasd1/Linear-Algebra-notes/releases/tag/v2026.12.05) contains 67 pages across 8 chapters.
