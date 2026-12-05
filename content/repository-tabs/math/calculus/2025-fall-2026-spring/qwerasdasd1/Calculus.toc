@@ -32,7 +32,7 @@
 \contentsline {section}{\numberline {4}Integration by Partial Fractions}{68}{section.7.4}%
 \contentsline {chapter}{\numberline {Chapter 8\hspace {.3em}}Polynomial Approximations to Functions}{71}{chapter.8}%
 \contentsline {section}{\numberline {1}The Taylor Polynomial for a Function}{71}{section.8.1}%
-\contentsline {section}{\numberline {2}Indeterminate Forms and L'Hu00f4pital's Rule}{77}{section.8.2}%
+\contentsline {section}{\numberline {2}Indeterminate Forms and L'Hôpital's Rule}{77}{section.8.2}%
 \contentsline {chapter}{\numberline {Chapter 9\hspace {.3em}}Sequences and Series}{81}{chapter.9}%
 \contentsline {section}{\numberline {1}Sequences and Partial Sums}{81}{section.9.1}%
 \contentsline {section}{\numberline {2}Convergence Tests for Series}{84}{section.9.2}%
