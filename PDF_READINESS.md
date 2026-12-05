@@ -15,7 +15,7 @@ Four repositories already contain a usable PDF that could back a PDF preview:
 
 | Repository | Existing PDF | Size | Release asset | Existing `.toc` |
 | --- | --- | ---: | --- | --- |
-| `JiamingShi-JsPhys/chem-notes` | `General_Chemistry_en.pdf`, `General_Chemistry_zh.pdf` | 229,821 / 501,915 B | `v1.0` | Yes (en/zh) |
+| `JiamingShi-JsPhys/chem-notes` | `General_Chemistry_en.pdf`, `General_Chemistry_zh.pdf` | 229,821 / 501,915 B | `v1.0` | No |
 | `qwerasdasd1/Calculus-notes` | `Calculus.pdf` | 928,920 B | No | No |
 | `qwerasdasd1/Linear-Algebra-notes` | `Linear Algebra.pdf` | 585,884 B | No | No |
 | `qwerasdasd1/PDE-notes` | `main.pdf` | 93,095 B | No | No |
@@ -29,10 +29,8 @@ Three repositories have no PDF at all:
 | `westlake-drawer/Probability-Theory` | No | No |
 
 All seven repositories do have a main TeX file with `\tableofcontents`, but that
-does not provide a PDF or a `.toc` file by itself. The chemistry TOCs were
-subsequently compiled from `chem-notes` commit
-`5dc68cee6428df7d8fb86f701af2c74d3ff82bd8` and added under
-`content/repository-tabs/chemistry/general-chemistry/undated/jiamingshi-jsphys/`.
+does not provide a PDF or a `.toc` file by itself. Chemistry is now configured
+with PDF-only `pdfSources`, so it does not need a TOC file.
 
 ## Existing PDF URLs
 
@@ -73,10 +71,17 @@ long-term source.
 
 ## What the Site Requires
 
-A PDF tab is attached to a local `repositoryTabs` entry. A `file` is mandatory;
-`source` only adds the PDF preview to that local tab. There is no PDF-only tab.
+There are two supported forms:
 
 ```yaml
+# PDF-only: no local TOC/custom tab required
+pdfSources:
+  - label: PDF
+    url: <verified HTTPS PDF URL>
+```
+
+```yaml
+# PDF attached to a local TOC or Markdown tab
 repositoryTabs:
   - id: toc
     label: TOC
@@ -86,17 +91,18 @@ repositoryTabs:
       url: <verified HTTPS PDF URL>
 ```
 
-For two PDFs, use a `documents` group, with one `file` and `source` per document.
+`pdfSources` is preferred when only the PDF tab is wanted. For two PDFs in
+either form, each entry gets its own `label` and `url`.
 
 ## Conclusion
 
 - Existing PDFs: `chem-notes` (two editions), `Calculus-notes`,
   `Linear-Algebra-notes`, and `PDE-notes`.
 - No existing PDF: Measure Theory, ODE, and Probability Theory.
-- The remaining six repositories have no existing `.toc`; chemistry now has
-  English and Chinese TOCs. A local tab file is still mandatory before the
-  other repositories can expose a PDF tab.
-- If local tab files are supplied later, the lowest-effort order is
-  `PDE-notes` → `Calculus-notes` → `Linear-Algebra-notes`.
+- None of the seven repositories has an existing `.toc`. PDF-only tabs can now
+  use `pdfSources`; chemistry is configured this way.
+- Without `pdfSources`, a local tab file is still mandatory for a PDF tab.
+- If PDF tabs are added to the remaining repositories, the lowest-effort order
+  is `PDE-notes` → `Calculus-notes` → `Linear-Algebra-notes`.
 
 FAA is intentionally excluded from this audit.

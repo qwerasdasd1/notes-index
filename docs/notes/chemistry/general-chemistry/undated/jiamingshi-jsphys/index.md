@@ -3,22 +3,11 @@ title: General Chemistry
 description: Chemical thermodynamics, electrochemistry, and chemical kinetics.
 sidebar_label: JiamingShi-JsPhys
 slug: /notes/chemistry/general-chemistry
-repositoryTabs:
-  - id: toc
-    label: TOC
-    documents:
-      - id: en
-        label: English PDF v1.0
-        file: content/repository-tabs/chemistry/general-chemistry/undated/jiamingshi-jsphys/general-chemistry-en.toc
-        source:
-          label: English PDF v1.0
-          url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_en.pdf
-      - id: zh
-        label: Chinese PDF v1.0
-        file: content/repository-tabs/chemistry/general-chemistry/undated/jiamingshi-jsphys/general-chemistry-zh.toc
-        source:
-          label: Chinese PDF v1.0
-          url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_zh.pdf
+pdfSources:
+  - label: English PDF v1.0
+    url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_en.pdf
+  - label: Chinese PDF v1.0
+    url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_zh.pdf
 ---
 
 # General Chemistry

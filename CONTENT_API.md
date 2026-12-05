@@ -67,6 +67,7 @@ Put YAML frontmatter between the first pair of `---` lines in `index.md`.
 | `sidebar_label` | String | Author/source name within the term category |
 | `slug` | String, optional | Explicit route, especially to preserve an existing URL |
 | `repositoryTabs` | Array, optional | Local custom tabs; omitted means no local tabs |
+| `pdfSources` | Array, optional | PDF-only tabs; does not require a local content file |
 
 For a new page, keep `title`, `description`, and `sidebar_label` meaningful.
 New pages can omit `slug` and use their nested file-based route.
@@ -272,9 +273,27 @@ have its own optional PDF `source`.
 The first document is the default. More than one document shows a **Document**
 selector; a one-document group works without showing the selector.
 
-Tab order is Overview, TOC (if declared), README, Contributing, License,
-then other custom tabs in declaration order. A reading guide or exercises tab
-uses the same schema with another ID and label.
+### PDF-only Sources
+
+Use `pdfSources` when the note set has downloadable PDFs but no local TOC or
+other custom tab. Each entry adds only to the generated **PDF** tab; no extra
+custom tab appears.
+
+```yaml
+pdfSources:
+  - label: English PDF v1.0
+    url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_en.pdf
+  - label: Chinese PDF v1.0
+    url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_zh.pdf
+```
+
+`pdfSources` requires the introduction to link to a GitHub repository and uses
+the same HTTPS/size validation as `source`. When both `repositoryTabs` and
+`pdfSources` are present, repeated PDF URLs are shown once.
+
+Tab order is Overview, TOC (if declared), PDF (if any source), README,
+Contributing, License, then other custom tabs in declaration order. A reading
+guide or exercises tab uses the same schema with another ID and label.
 
 ## Rendering and Data Ownership
 
