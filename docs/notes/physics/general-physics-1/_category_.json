@@ -1,0 +1,9 @@
+{
+  "label": "General Physics 1",
+  "description": "General physics notes covering mechanics, oscillations, rigid-body rotation, kinetic theory, and thermodynamics.",
+  "link": {
+    "type": "generated-index",
+    "slug": "/notes/physics/general-physics-1/editions",
+    "description": "General physics notes, organized by teaching term and source."
+  }
+}
