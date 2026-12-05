@@ -281,15 +281,24 @@ custom tab appears.
 
 ```yaml
 pdfSources:
-  - label: English PDF v1.0
+  - id: en
+    label: English PDF v1.0
     url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_en.pdf
-  - label: Chinese PDF v1.0
+  - id: zh
+    label: Chinese PDF v1.0
     url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_zh.pdf
 ```
 
+`id` is optional but recommended when multiple PDFs exist; it keeps
+`?view=pdf&document=pdf--<id>` links stable when entries are reordered. Without
+an explicit ID, a short URL hash is used. IDs must match
+`^[a-z][a-z0-9-]*$` and must not collide with another PDF's scope.
+
 `pdfSources` requires the introduction to link to a GitHub repository and uses
-the same HTTPS/size validation as `source`. When both `repositoryTabs` and
-`pdfSources` are present, repeated PDF URLs are shown once.
+the same HTTPS/size validation as `source`. PDF URLs must use GitHub-hosted
+HTTPS hosts: `github.com`, `raw.githubusercontent.com`, or
+`*.githubusercontent.com`. When both `repositoryTabs` and `pdfSources` are
+present, repeated PDF URLs are shown once.
 
 Tab order is Overview, TOC (if declared), PDF (if any source), README,
 Contributing, License, then other custom tabs in declaration order. A reading

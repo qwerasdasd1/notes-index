@@ -4,9 +4,11 @@ description: Chemical thermodynamics, electrochemistry, and chemical kinetics.
 sidebar_label: JiamingShi-JsPhys
 slug: /notes/chemistry/general-chemistry
 pdfSources:
-  - label: English PDF v1.0
+  - id: en
+    label: English PDF v1.0
     url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_en.pdf
-  - label: Chinese PDF v1.0
+  - id: zh
+    label: Chinese PDF v1.0
     url: https://github.com/JiamingShi-JsPhys/chem-notes/releases/download/v1.0/General_Chemistry_zh.pdf
 ---
 
