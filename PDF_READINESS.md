@@ -26,7 +26,7 @@ Three repositories have no PDF at all:
 | --- | --- | --- |
 | `westlake-drawer/Measure-Theory-and-Real-Analysis` | No | No |
 | `westlake-drawer/Ordinary-Differential-Equations` | No | No |
-| `westlake-drawer/Probability-Theory` | No | No |
+| `JieteXue/probability-theory` | No | No |
 
 All seven repositories do have a main TeX file with `\tableofcontents`, but that
 does not provide a PDF or a `.toc` file by itself. Chemistry is now configured

@@ -1,7 +1,7 @@
 ---
 title: Probability Theory
 description: Probability theory notes with chapter-based LaTeX sources.
-sidebar_label: Westlake Drawer
+sidebar_label: JieteXue
 slug: /notes/math/probability-theory
 ---
 
@@ -11,6 +11,6 @@ slug: /notes/math/probability-theory
 
 Course notes for Probability Theory, with LaTeX sources organized by chapter.
 
-- Repository: [Probability-Theory](https://github.com/westlake-drawer/Probability-Theory)
-- Contents: `Probability Theory.tex` and chapter sources in `Chapters/`.
+- Repository: [probability-theory](https://github.com/JieteXue/probability-theory)
+- Contents: `probability-theory.tex`, chapter sources in `chapters/`, and a brief note in `brief-notes/`.
 - Maintenance: updated as new notes and corrections become available.
