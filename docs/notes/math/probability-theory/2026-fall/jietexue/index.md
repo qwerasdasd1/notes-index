@@ -1,6 +1,6 @@
 ---
 title: Probability Theory
-description: Probability theory notes with chapter-based LaTeX sources.
+description: Probability theory notes for Fall 2026, with chapter-based LaTeX sources.
 sidebar_label: JieteXue
 slug: /notes/math/probability-theory
 ---
@@ -9,7 +9,7 @@ slug: /notes/math/probability-theory
 
 <ResourceFacts />
 
-Course notes for Probability Theory, with LaTeX sources organized by chapter.
+Course notes for Probability Theory (Fall 2026), with LaTeX sources organized by chapter.
 
 - Repository: [probability-theory](https://github.com/JieteXue/probability-theory)
 - Contents: `probability-theory.tex`, chapter sources in `chapters/`, and a brief note in `brief-notes/`.
